@@ -2,6 +2,10 @@
 
 All notable changes to `spatie-holidays` will be documented in this file.
 
+## 1.0.5 - 2026-12-16
+
+- Update the pinned indexmap dependency to 2.15.0.
+
 ## 1.0.3 - 2026-11-30
 
 - Use the Korean lunar calendar for Seollal, Buddha's Birthday and Chuseok, fixing dates that differ from the Chinese calendar.
