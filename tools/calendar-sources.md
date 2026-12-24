@@ -41,6 +41,24 @@ Orthodox Easter is calculated in the Julian calendar and then converted to Grego
 
 [Labour Code Article 154(2)](https://www.mlsp.government.bg/uploads/37/politiki/trud/zakonodatelstvo/eng/kt-eng-0824.pdf), amended in State Gazette 105/2016 and effective in 2017, establishes substitute non-working days for fixed holidays falling on weekends. Do not apply the recurring rule retroactively to 2016. This does not reconstruct individually declared historical days off.
 
+Easter Monday is not a working day either, so a substitute skips the Easter holidays as well. In 2021 Labour Day falls on Saturday and Easter on Sunday, May 2, so its substitute is Tuesday, May 4. The [PHP fix](https://github.com/spatie/holidays/commit/feffcbe) applies the same rule.
+
+## Andorra
+
+The [Govern d'Andorra's 2026 labour calendar](https://www.govern.ad/ca/w/s-aprova-el-calendari-laboral-per-al-2026) lists Immaculada Concepció on December 8. The only November holiday is November 1. [PHP #365](https://github.com/spatie/holidays/pull/365) corrects the same November 8 date.
+
+## Philippines
+
+Bonifacio Day is November 30. [Proclamation No. 90](https://www.officialgazette.gov.ph/downloads/2022/11nov/20221109-PROC-90-FRM.pdf) moved it to November 27 for 2023 only. The [PHP fix](https://github.com/spatie/holidays/commit/933d6c9) uses the same dates.
+
+## United Kingdom
+
+[GOV.UK's bank holiday data](https://www.gov.uk/bank-holidays.json) places the 2022 Spring bank holiday on Thursday, June 2, next to the Platinum Jubilee bank holiday on June 3, in England and Wales, Scotland and Northern Ireland. Other years keep the last Monday in May. The [PHP fix](https://github.com/spatie/holidays/commit/5e1804d) moves the same date.
+
+## Finland
+
+All Saints' Day is the Saturday from October 31 through November 6, as the [University of Helsinki Almanac Office](https://almanakka.helsinki.fi/en/flag-days-and-holidays) gives it. In 2026 October 31 is itself a Saturday. [PHP #366](https://github.com/spatie/holidays/pull/366) includes October 31 the same way.
+
 ## Differential expectations
 
 `tests/php-parity.json` remains the unmodified pinned PHP reference. `tests/calendar-corrections.json` records fingerprints only for the configurations affected by the rules above. Every other configuration must still match the reference. The regression test checks independently sourced dates and reform boundaries so accepting a new fingerprint alone cannot establish correctness.

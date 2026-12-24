@@ -355,3 +355,34 @@ fn calculates_sourced_calendar_dates_instead_of_inheriting_reference_errors() {
         );
     }
 }
+
+#[test]
+fn places_holidays_corrected_in_php_on_their_sourced_dates_only() {
+    // Sources are in tools/calendar-sources.md.
+    let bulgarian_labour_day =
+        "Ден на труда и на международната работническа солидарност (неприсъствен ден)";
+    for (country, year, name, expected) in [
+        ("ad", 2026, "Immaculada Concepció", "2026-12-08"),
+        ("ph", 2023, "Bonifacio Day", "2023-11-27"),
+        ("ph", 2024, "Bonifacio Day", "2024-11-30"),
+        ("ph", 2026, "Bonifacio Day", "2026-11-30"),
+        ("gb-eng", 2022, "Spring bank holiday", "2022-06-02"),
+        ("gb-sct", 2022, "Spring bank holiday", "2022-06-02"),
+        ("gb-cym", 2022, "Spring bank holiday", "2022-06-02"),
+        ("gb-nir", 2022, "Spring bank holiday", "2022-06-02"),
+        ("gb-eng", 2023, "Spring bank holiday", "2023-05-29"),
+        ("fi", 2025, "Pyhäinpäivä", "2025-11-01"),
+        ("fi", 2026, "Pyhäinpäivä", "2026-10-31"),
+        ("fi", 2027, "Pyhäinpäivä", "2027-11-06"),
+        ("bg", 2021, bulgarian_labour_day, "2021-05-04"),
+        ("bg", 2027, bulgarian_labour_day, "2027-05-04"),
+    ] {
+        let holidays = Holidays::for_country(country, year).unwrap().get().unwrap();
+        let dates: Vec<_> = holidays
+            .iter()
+            .filter(|holiday| holiday.name == name)
+            .map(|holiday| holiday.date)
+            .collect();
+        assert_eq!(dates, [date(expected)], "{country} {year}: {name}");
+    }
+}

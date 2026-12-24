@@ -50,7 +50,7 @@ impl Rules<'_> {
                 },
                 Holiday {
                     name: "Immaculada Concepció".to_owned(),
-                    date: parse_date(&(format!("{}-11-08", year)))?,
+                    date: parse_date(&(format!("{}-12-08", year)))?,
                     holiday_type: HolidayType::National,
                     region: None,
                 },
