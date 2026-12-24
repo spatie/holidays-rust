@@ -68,7 +68,12 @@ impl Rules<'_> {
             },
             Holiday {
                 name: "Spring bank holiday".to_owned(),
-                date: parse_date(&(format!("last monday of may {}", year)))?,
+                date: if year == 2022 {
+                    // Moved next to the Platinum Jubilee bank holiday.
+                    parse_date("2022-06-02")?
+                } else {
+                    parse_date(&(format!("last monday of may {}", year)))?
+                },
                 holiday_type: HolidayType::National,
                 region: None,
             },

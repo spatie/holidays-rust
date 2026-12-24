@@ -38,21 +38,21 @@
     "country": "bg",
     "region": null,
     "locale": null,
-    "sha256": "a56bdbf78325e65c999da8a6f15832361a3258b2393c4cb5a8cab539335539f5",
+    "sha256": "34cfa0c337e696141c32d5809f7e2c633875f2408880801c79b46e901f1db7e8",
     "reason": "tools/calendar-sources.md: Bulgaria"
   },
   {
     "country": "bg",
     "region": null,
     "locale": "unknown",
-    "sha256": "a56bdbf78325e65c999da8a6f15832361a3258b2393c4cb5a8cab539335539f5",
+    "sha256": "34cfa0c337e696141c32d5809f7e2c633875f2408880801c79b46e901f1db7e8",
     "reason": "tools/calendar-sources.md: Bulgaria"
   },
   {
     "country": "bg",
     "region": null,
     "locale": "en",
-    "sha256": "cc35799bbab92dd69d61d29cabf7b74aa5e34da6e3b16f2aecc41cce24a2a3c1",
+    "sha256": "24e238eca4b3dbb6c4344b54c8675427e56a9a29dc74aa8adaf861e81b235b0d",
     "reason": "tools/calendar-sources.md: Bulgaria"
   },
   {
@@ -565,5 +565,110 @@
     "locale": "en",
     "sha256": "58301a1fdeeca9f7bf3bda32752acf855970fcf0a50cd4dafe8ac106a82ac475",
     "reason": "tools/calendar-sources.md: Chinese-calendar dates"
+  },
+  {
+    "country": "ad",
+    "region": null,
+    "locale": null,
+    "sha256": "7236d95769242220863ab648a2e3af72c2cf5366929582cbb2c8de9e1a6e959b",
+    "reason": "tools/calendar-sources.md: Andorra"
+  },
+  {
+    "country": "ad",
+    "region": null,
+    "locale": "unknown",
+    "sha256": "7236d95769242220863ab648a2e3af72c2cf5366929582cbb2c8de9e1a6e959b",
+    "reason": "tools/calendar-sources.md: Andorra"
+  },
+  {
+    "country": "gb-eng",
+    "region": null,
+    "locale": null,
+    "sha256": "2577a205b8b2fb5d2362c172bb343537b38fcff901fd0ec8f03d561642e7007b",
+    "reason": "tools/calendar-sources.md: United Kingdom"
+  },
+  {
+    "country": "gb-eng",
+    "region": null,
+    "locale": "unknown",
+    "sha256": "2577a205b8b2fb5d2362c172bb343537b38fcff901fd0ec8f03d561642e7007b",
+    "reason": "tools/calendar-sources.md: United Kingdom"
+  },
+  {
+    "country": "fi",
+    "region": null,
+    "locale": null,
+    "sha256": "b3aed654e2f5971130f76a1cd7fd4a57e1fb612f9cb5ba8c8f898405d0fb7fa8",
+    "reason": "tools/calendar-sources.md: Finland"
+  },
+  {
+    "country": "fi",
+    "region": null,
+    "locale": "unknown",
+    "sha256": "b3aed654e2f5971130f76a1cd7fd4a57e1fb612f9cb5ba8c8f898405d0fb7fa8",
+    "reason": "tools/calendar-sources.md: Finland"
+  },
+  {
+    "country": "fi",
+    "region": null,
+    "locale": "sv",
+    "sha256": "c302ded3878670c40721c83d6d4c5938120b44d4c0cd2e404740e2cb24dd3528",
+    "reason": "tools/calendar-sources.md: Finland"
+  },
+  {
+    "country": "gb-nir",
+    "region": null,
+    "locale": null,
+    "sha256": "7fbe40b31efadc5385ed4e60ceeccab9097047da829a63c151ddb9de7db34dec",
+    "reason": "tools/calendar-sources.md: United Kingdom"
+  },
+  {
+    "country": "gb-nir",
+    "region": null,
+    "locale": "unknown",
+    "sha256": "7fbe40b31efadc5385ed4e60ceeccab9097047da829a63c151ddb9de7db34dec",
+    "reason": "tools/calendar-sources.md: United Kingdom"
+  },
+  {
+    "country": "ph",
+    "region": null,
+    "locale": null,
+    "sha256": "ddff3ea3fd173c9c3548e24999a31fcf9b237ec694320b109e620fb8d22ff841",
+    "reason": "tools/calendar-sources.md: Philippines"
+  },
+  {
+    "country": "ph",
+    "region": null,
+    "locale": "unknown",
+    "sha256": "ddff3ea3fd173c9c3548e24999a31fcf9b237ec694320b109e620fb8d22ff841",
+    "reason": "tools/calendar-sources.md: Philippines"
+  },
+  {
+    "country": "gb-sct",
+    "region": null,
+    "locale": null,
+    "sha256": "f2c93ba04e05333b7ef04730497301f81035c0e89c1c0f2b2b753026ef794aee",
+    "reason": "tools/calendar-sources.md: United Kingdom"
+  },
+  {
+    "country": "gb-sct",
+    "region": null,
+    "locale": "unknown",
+    "sha256": "f2c93ba04e05333b7ef04730497301f81035c0e89c1c0f2b2b753026ef794aee",
+    "reason": "tools/calendar-sources.md: United Kingdom"
+  },
+  {
+    "country": "gb-cym",
+    "region": null,
+    "locale": null,
+    "sha256": "2577a205b8b2fb5d2362c172bb343537b38fcff901fd0ec8f03d561642e7007b",
+    "reason": "tools/calendar-sources.md: United Kingdom"
+  },
+  {
+    "country": "gb-cym",
+    "region": null,
+    "locale": "unknown",
+    "sha256": "2577a205b8b2fb5d2362c172bb343537b38fcff901fd0ec8f03d561642e7007b",
+    "reason": "tools/calendar-sources.md: United Kingdom"
   }
 ]

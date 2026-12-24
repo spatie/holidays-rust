@@ -32,7 +32,12 @@ impl Rules<'_> {
                 },
                 Holiday {
                     name: "Bonifacio Day".to_owned(),
-                    date: parse_date(&(format!("{}-11-27", year)))?,
+                    date: if year == 2023 {
+                        // Moved to November 27 in 2023 by Proclamation No. 90.
+                        parse_date("2023-11-27")?
+                    } else {
+                        parse_date(&(format!("{}-11-30", year)))?
+                    },
                     holiday_type: HolidayType::National,
                     region: None,
                 },

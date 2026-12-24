@@ -2,6 +2,10 @@
 
 All notable changes to `spatie-holidays` will be documented in this file.
 
+## 1.0.6 - Unreleased
+
+- Correct Andorra's Immaculate Conception, the Philippines' Bonifacio Day, the UK's 2022 Spring bank holiday and Finland's All Saints' Day, and skip the Easter holidays when moving a Bulgarian holiday off a weekend, as the PHP package does.
+
 ## 1.0.5 - 2026-12-16
 
 - Update the pinned indexmap dependency to 2.15.0.

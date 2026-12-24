@@ -92,7 +92,7 @@ impl Rules<'_> {
             },
             Holiday {
                 name: "Pyhäinpäivä".to_owned(),
-                date: date_next(super::date(year, 10, 31)?, 6)?,
+                date: date_next(super::date(year, 10, 30)?, 6)?,
                 holiday_type: HolidayType::National,
                 region: None,
             },

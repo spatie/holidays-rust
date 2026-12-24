@@ -5,14 +5,15 @@ pub(super) struct Rules<'a> {
 impl Rules<'_> {
     pub(super) fn all_holidays(&self, year: i32) -> Result<Vec<Holiday>, Error> {
         let fixed_holidays = self.fixed_holidays(year)?;
+        let variable_holidays = self.variable_holidays(year)?;
         Ok([
             fixed_holidays.clone(),
             if year >= 2017 {
-                self.substitute_holidays(fixed_holidays)?
+                self.substitute_holidays(fixed_holidays, &variable_holidays)?
             } else {
                 Vec::new()
             },
-            self.variable_holidays(year)?,
+            variable_holidays,
         ]
         .concat())
     }
@@ -51,9 +52,15 @@ impl Rules<'_> {
     pub(super) fn substitute_holidays(
         &self,
         mut fixed_holidays: Vec<Holiday>,
+        variable_holidays: &[Holiday],
     ) -> Result<Vec<Holiday>, Error> {
         fixed_holidays.sort_by_key(|h| h.date);
-        let holiday_dates: Vec<_> = fixed_holidays.iter().map(|holiday| holiday.date).collect();
+        // The Easter days aren't working days either, so a substitute skips them too.
+        let holiday_dates: Vec<_> = fixed_holidays
+            .iter()
+            .chain(variable_holidays)
+            .map(|holiday| holiday.date)
+            .collect();
         let mut used_dates = vec![];
         let mut substitutes = vec![];
         for holiday in fixed_holidays {
